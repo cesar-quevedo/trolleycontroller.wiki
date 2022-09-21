@@ -19,5 +19,5 @@ This setting is different from device to device, so change it if needed. Serial 
 * There's a lot of `out = ser.readline().decode('utf-8', 'ignore').strip()` `print(str(out))` because it reads data faster and makes everything run more smoothly
 * If the GUI is uploaded to another device,`ImageTk.PhotoImage(Image.open("path name")` must be changed. Don't have to change it on the Raspberry pi.
 * Enable all the `#self.---.configure(state=customtkinter.NORMAL)` and `#self.---.configure(state=customtkinter.DISABLED)` when done programming. I did this because it made it easier for me to edit and run code because I didn't had to wait for the serial to connect to be able to see the changes I made.
-
-**#Useful Terminal Commands**
+***
+# **USEFUL TERMINAL COMMANDS**
